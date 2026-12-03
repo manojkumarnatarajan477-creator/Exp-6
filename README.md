@@ -1,32 +1,54 @@
 # Exp - 6 STUDENT ONLINE EXAM REGISTRATION SYSTEM
+## NAME : MANOJ KUMAR N
+## REGISTER NUMBER : 212225230168
 
 # AIM:
 
+To draw the UML diagram for Student Online Exam Registration System.
+
 # SRS (Procedure):
 
-# DIAGRAMS:
-(Upload all 6 diagrams)
-## USE CASE DIAGRAM:
-<img width="1375" height="891" alt="image" src="https://github.com/user-attachments/assets/eeb94323-623f-4808-864c-60dd1ab7e957" />
+## Step 1: Problem Identification
 
+Manual exam registration causes errors, delays, and difficulty in managing student data. The system aims to automate online exam registration, fee payment, and admit card generation.    
 
-## CLASS DIAGRAM:
-<img width="797" height="592" alt="image" src="https://github.com/user-attachments/assets/3de821e6-c204-471c-afb9-5ac423ae0a1c" />
+## Step 2: Requirement Analysis
 
+Users: Student, Admin, and Exam Coordinator.    
+Main Functions: Student login, exam registration, subject selection, fee payment, and admit card download.    
+Non-Functional Needs: Data security, reliability, user-friendly interface, and fast processing.
 
-## ACTIVITY DIAGRAM:
-<img width="1210" height="906" alt="image" src="https://github.com/user-attachments/assets/39409a92-b96b-492b-b722-987fc0554ba7" />
+## Step 3: System Design
 
+Create UML diagrams: Use Case, Class, Activity, Sequence, Communication, and Package diagrams.    
+Design database tables for Students, Exams, Subjects, Payments, and Admit Cards.
 
-## SEQUENCE DIAGRAM:
-<img width="1263" height="817" alt="image" src="https://github.com/user-attachments/assets/5fbb8450-0b41-452c-8310-8cce42ec2c82" />
+# UML DIAGRAMS:
 
+## Usecase Diagram:
+ 
+<img width="997" height="903" alt="image" src="https://github.com/user-attachments/assets/6710f442-6347-4193-af06-54ef54deab0d" />
 
-## COMMUNICATION DIAGRAM:
-<img width="1257" height="893" alt="image" src="https://github.com/user-attachments/assets/6726b558-d43d-445c-af06-a7702d80bbec" />
+## Class Diagram:
 
+<img width="1168" height="837" alt="image" src="https://github.com/user-attachments/assets/e755ecdc-21e5-4339-ae53-04dbe353ce52" />
 
-## PACKAGE DIAGRAM:
+## Activity Diagram:
 
+<img width="561" height="1062" alt="image" src="https://github.com/user-attachments/assets/ab647590-2dfc-4ba6-84b9-74b876e8ff54" />
+
+## Communication Diagram:
+
+<img width="1066" height="777" alt="image" src="https://github.com/user-attachments/assets/4fc30e81-9c1f-44dd-a35f-0dec88d97b49" />
+
+## Package Diagram:
+
+<img width="1022" height="681" alt="image" src="https://github.com/user-attachments/assets/48cca1a6-82f0-4c95-adbc-9d3a9209908a" />
+
+## Sequence Diagram:
+
+<img width="1018" height="796" alt="image" src="https://github.com/user-attachments/assets/70a87b00-f3d9-4b49-b012-3ebf5c794f77" />
 
 # RESULT:
+
+Thus the program is verified succeccfully.
