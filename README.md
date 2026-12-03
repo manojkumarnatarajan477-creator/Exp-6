@@ -35,7 +35,11 @@ Design database tables for Students, Exams, Subjects, Payments, and Admit Cards.
 
 ## Activity Diagram:
 
-<img width="561" height="1062" alt="image" src="https://github.com/user-attachments/assets/ab647590-2dfc-4ba6-84b9-74b876e8ff54" />
+<img width="997" height="903" alt="image" src="https://github.com/user-attachments/assets/ab647590-2dfc-4ba6-84b9-74b876e8ff54" />
+
+## Sequence Diagram:
+
+<img width="1018" height="796" alt="image" src="https://github.com/user-attachments/assets/70a87b00-f3d9-4b49-b012-3ebf5c794f77" />
 
 ## Communication Diagram:
 
@@ -45,9 +49,7 @@ Design database tables for Students, Exams, Subjects, Payments, and Admit Cards.
 
 <img width="1022" height="681" alt="image" src="https://github.com/user-attachments/assets/48cca1a6-82f0-4c95-adbc-9d3a9209908a" />
 
-## Sequence Diagram:
 
-<img width="1018" height="796" alt="image" src="https://github.com/user-attachments/assets/70a87b00-f3d9-4b49-b012-3ebf5c794f77" />
 
 # RESULT:
 
