@@ -26,8 +26,8 @@ Design database tables for Students, Exams, Subjects, Payments, and Admit Cards.
 # UML DIAGRAMS:
 
 ## Usecase Diagram:
- 
-<img width="997" height="903" alt="image" src="https://github.com/user-attachments/assets/6710f442-6347-4193-af06-54ef54deab0d" />
+ <img width="1223" height="1016" alt="image" src="https://github.com/user-attachments/assets/876be4a3-6144-4e30-a609-45db07e23ae6" />
+
 
 ## Class Diagram:
 
